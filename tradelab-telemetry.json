@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T01:06:44.734Z",
+  "generatedAt": "2026-11-29T13:06:33.024Z",
   "summary": {
     "totalCandidates": 18,
-    "live": 15,
-    "quarantined": 0,
+    "live": 14,
+    "quarantined": 1,
     "rejected": 2,
     "readyForReview": 1
   },
@@ -30,11 +30,11 @@
       "avgPnlPerTrade": 11.38
     },
     "breakout": {
-      "totalPnl": 741.3268659721247,
-      "trades": 48,
-      "wins": 30,
-      "losses": 18,
-      "maxDd": 2.49,
+      "totalPnl": 767.1859431857572,
+      "trades": 50,
+      "wins": 31,
+      "losses": 19,
+      "maxDd": 2.96,
       "symbols": [
         "BTCUSDT",
         "ETHUSDT",
@@ -45,12 +45,12 @@
         "DOTUSDT",
         "AVAXUSDT"
       ],
-      "forwardPnl": 741.3299999999999,
-      "forwardTrades": 48,
+      "forwardPnl": 767.19,
+      "forwardTrades": 50,
       "avgHoldBars": 0,
       "totalHoldBars": 0,
-      "winRate": 62.5,
-      "avgPnlPerTrade": 15.44
+      "winRate": 62,
+      "avgPnlPerTrade": 15.34
     }
   },
   "byTimeOfDay": {
@@ -80,9 +80,9 @@
       "avgPnl": -114.91
     },
     "5": {
-      "pnl": -114.96,
-      "trades": 3,
-      "avgPnl": -38.32
+      "pnl": -41.07,
+      "trades": 4,
+      "avgPnl": -10.27
     },
     "6": {
       "pnl": 0,
@@ -145,9 +145,9 @@
       "avgPnl": 0
     },
     "18": {
-      "pnl": 0,
-      "trades": 0,
-      "avgPnl": 0
+      "pnl": -48.03,
+      "trades": 1,
+      "avgPnl": -48.03
     },
     "19": {
       "pnl": 0,
@@ -207,9 +207,9 @@
       "avgPnl": 5.43
     },
     "Saturday": {
-      "pnl": 431.64,
-      "trades": 12,
-      "avgPnl": 35.97
+      "pnl": 457.49,
+      "trades": 14,
+      "avgPnl": 32.68
     }
   },
   "equityCurve": [
@@ -616,26 +616,40 @@
       "pnl": -110.49,
       "symbol": "LINKUSDT",
       "strategy": "breakout"
+    },
+    {
+      "time": "2026-11-29 05:00",
+      "equity": 10795.76,
+      "pnl": -48.03,
+      "symbol": "LINKUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-11-29 09:00",
+      "equity": 10869.65,
+      "pnl": 73.89,
+      "symbol": "DOTUSDT",
+      "strategy": "breakout"
     }
   ],
   "riskAdjusted": {
-    "sharpeRatio": 4.174,
-    "sortinoRatio": 4.22,
-    "calmarRatio": 46.846,
-    "maxDrawdown": 5.45,
-    "avgDailyReturn": 1.0134,
-    "dailyVolatility": 3.8162,
-    "annualizedReturn": 255.39,
-    "totalTrades": 57
+    "sharpeRatio": 4.16,
+    "sortinoRatio": 4.243,
+    "calmarRatio": 43.089,
+    "maxDrawdown": 5.87,
+    "avgDailyReturn": 1.0038,
+    "dailyVolatility": 3.7924,
+    "annualizedReturn": 252.95,
+    "totalTrades": 59
   },
   "distribution": {
-    "totalTrades": 57,
+    "totalTrades": 59,
     "pnls": {
       "min": -134.82,
       "max": 215.76,
       "median": 14.83,
-      "avg": 14.8,
-      "stdDev": 73.66
+      "avg": 14.74,
+      "stdDev": 73.27
     },
     "holdTime": {
       "avgBars": 0,
