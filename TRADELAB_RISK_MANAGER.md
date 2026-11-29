@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-11-28T16:44:23.413Z
+Generated: 2026-11-29T01:06:44.615Z
 Status: **NORMAL**
 
 ---
@@ -24,7 +24,7 @@ Status: **NORMAL**
 
 ## Hard Exposure
 
-- **Open Notional:** 5558.32 USDT (max 30000)
+- **Open Notional:** 7545.46 USDT (max 30000)
 - **Status:** OK
 
 ## Active Locks
@@ -61,20 +61,20 @@ Status: **NORMAL**
 
 ## Portfolio Heat
 
-- **Heat:** 0.4% / 5% max
+- **Heat:** 0.43% / 5% max
 - **Status:** NORMAL
 - **Recommendation:** Portfolio heat within normal range.
 
 ## Correlation Guard
 
 - **OK:** ❌
-- **Active Positions:** 14
-- **Sector Distribution:** {"alt_mid":5,"blue_chip":3,"alt_large":6}
+- **Active Positions:** 15
+- **Sector Distribution:** {"alt_mid":5,"blue_chip":3,"alt_large":7}
 - **Warnings:**
   - ⚠️ alt_mid: 5 positions (max 3)
-  - ⚠️ alt_large: 6 positions (max 3)
+  - ⚠️ alt_large: 7 positions (max 3)
 - **Blocks:**
-  - 🚫 max_concurrent_positions: 14/3
+  - 🚫 max_concurrent_positions: 15/3
 
 ## Trailing Stops
 
@@ -82,9 +82,11 @@ Status: **NORMAL**
 
 ## Margin Monitor
 
-- **Margin Level:** 195.09%
+- **Margin Level:** 143.71%
 - **Total PnL:** 843.79 USDT
-- **Total Exposure:** 5558.32 USDT
+- **Total Exposure:** 7545.46 USDT
+- **Warnings:**
+  - ℹ️ low_margin: 143.71% (threshold: 150%)
 
 ## Statistics
 
