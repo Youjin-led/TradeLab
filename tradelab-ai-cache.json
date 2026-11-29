@@ -9,17 +9,17 @@
     "aiDecision": "HOLD",
     "aiConfidence": 58,
     "classical": "HOLD",
-    "latencyMs": 1525,
-    "price": 0.03706,
+    "latencyMs": 1412,
+    "price": 0.03676,
     "indicators": {
-      "rsi": 51.2,
-      "adx": 18.1,
+      "rsi": 54,
+      "adx": 26.4,
       "trend": "bearish",
-      "atrPct": 1.06,
-      "volRatio": 0.23
+      "atrPct": 1.78,
+      "volRatio": 1.09
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:53.107Z",
+    "timestamp": "2026-11-29T22:36:10.258Z",
     "fromCache": false
   },
   "ATOMUSDT:1h": {
@@ -53,19 +53,19 @@
     "source": "merge-both-hold",
     "reasoning": "Оба источника: HOLD",
     "aiDecision": "HOLD",
-    "aiConfidence": 62,
+    "aiConfidence": 55,
     "classical": "HOLD",
-    "latencyMs": 1440,
-    "price": 0.2364,
+    "latencyMs": 1326,
+    "price": 0.2455,
     "indicators": {
-      "rsi": 32.6,
-      "adx": 16.8,
+      "rsi": 49.9,
+      "adx": 23.9,
       "trend": "bullish",
-      "atrPct": 2.15,
-      "volRatio": 0.5
+      "atrPct": 2.19,
+      "volRatio": 0.79
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:37.000Z",
+    "timestamp": "2026-11-29T22:36:06.472Z",
     "fromCache": false
   },
   "NEARUSDT:4h": {
@@ -78,17 +78,17 @@
     "aiDecision": "HOLD",
     "aiConfidence": 62,
     "classical": "HOLD",
-    "latencyMs": 1222,
-    "price": 2.923,
+    "latencyMs": 1252,
+    "price": 2.904,
     "indicators": {
-      "rsi": 33.6,
-      "adx": 15.7,
+      "rsi": 40,
+      "adx": 10,
       "trend": "bullish",
-      "atrPct": 2.39,
-      "volRatio": 0.23
+      "atrPct": 2.43,
+      "volRatio": 0.69
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:38.732Z",
+    "timestamp": "2026-11-29T22:35:56.723Z",
     "fromCache": false
   },
   "AVAXUSDT:1h": {
@@ -168,19 +168,19 @@
     "source": "merge-both-hold",
     "reasoning": "Оба источника: HOLD",
     "aiDecision": "HOLD",
-    "aiConfidence": 62,
+    "aiConfidence": 65,
     "classical": "HOLD",
-    "latencyMs": 1829,
-    "price": 0.06941,
+    "latencyMs": 1512,
+    "price": 0.06881,
     "indicators": {
-      "rsi": 58.8,
-      "adx": 53.2,
-      "trend": "bearish",
-      "atrPct": 1.75,
-      "volRatio": 0.07
+      "rsi": 56.6,
+      "adx": 70.5,
+      "trend": "bullish",
+      "atrPct": 1.94,
+      "volRatio": 0.3
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:49.355Z",
+    "timestamp": "2026-11-29T22:36:08.416Z",
     "fromCache": false
   },
   "RENDERUSDT:4h": {
@@ -209,24 +209,24 @@
   "BTCUSDT:4h": {
     "symbol": "BTCUSDT",
     "interval": "4h",
-    "decision": "HOLD",
-    "confidence": 0,
-    "source": "merge-both-hold",
-    "reasoning": "Оба источника: HOLD",
+    "decision": "SELL",
+    "confidence": 50,
+    "source": "merge-classical",
+    "reasoning": "[Class] Классика: . AI: HOLD (62%)",
     "aiDecision": "HOLD",
     "aiConfidence": 62,
-    "classical": "HOLD",
-    "latencyMs": 1446,
-    "price": 58911.5,
+    "classical": "SELL",
+    "latencyMs": 1610,
+    "price": 59384.3,
     "indicators": {
-      "rsi": 13.3,
-      "adx": 20.6,
+      "rsi": 42.2,
+      "adx": 8.9,
       "trend": "bearish",
-      "atrPct": 1.35,
-      "volRatio": 0.34
+      "atrPct": 1.32,
+      "volRatio": 0.71
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:44.764Z",
+    "timestamp": "2026-11-29T22:36:02.938Z",
     "fromCache": false
   },
   "DOTUSDT:1h": {
@@ -278,24 +278,24 @@
   "SOLUSDT:4h": {
     "symbol": "SOLUSDT",
     "interval": "4h",
-    "decision": "HOLD",
-    "confidence": 0,
-    "source": "merge-both-hold",
-    "reasoning": "Оба источника: HOLD",
+    "decision": "SELL",
+    "confidence": 50,
+    "source": "merge-classical",
+    "reasoning": "[Class] Классика: . AI: HOLD (62%)",
     "aiDecision": "HOLD",
     "aiConfidence": 62,
-    "classical": "HOLD",
-    "latencyMs": 1456,
-    "price": 70.16,
+    "classical": "SELL",
+    "latencyMs": 1173,
+    "price": 70.34,
     "indicators": {
-      "rsi": 40.5,
-      "adx": 17.4,
+      "rsi": 35.9,
+      "adx": 6.8,
       "trend": "bullish",
-      "atrPct": 1.71,
-      "volRatio": 0.19
+      "atrPct": 1.67,
+      "volRatio": 0.62
     },
     "params": null,
-    "timestamp": "2026-11-29T01:07:00.351Z",
+    "timestamp": "2026-11-29T22:36:11.850Z",
     "fromCache": false
   },
   "LINKUSDT:4h": {
@@ -331,17 +331,17 @@
     "aiDecision": "HOLD",
     "aiConfidence": 62,
     "classical": "HOLD",
-    "latencyMs": 1532,
-    "price": 0.6316,
+    "latencyMs": 1839,
+    "price": 0.6225,
     "indicators": {
-      "rsi": 18.6,
-      "adx": 24.9,
+      "rsi": 27,
+      "adx": 18.3,
       "trend": "bearish",
-      "atrPct": 1.85,
-      "volRatio": 0.37
+      "atrPct": 1.87,
+      "volRatio": 0.96
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:40.742Z",
+    "timestamp": "2026-11-29T22:35:58.987Z",
     "fromCache": false
   },
   "ETHUSDT:4h": {
@@ -354,40 +354,40 @@
     "aiDecision": "HOLD",
     "aiConfidence": 62,
     "classical": "HOLD",
-    "latencyMs": 1774,
-    "price": 1633.45,
+    "latencyMs": 1366,
+    "price": 1638,
     "indicators": {
-      "rsi": 9.2,
-      "adx": 33.5,
+      "rsi": 35.9,
+      "adx": 23.3,
       "trend": "bearish",
-      "atrPct": 1.63,
-      "volRatio": 0.42
+      "atrPct": 1.51,
+      "volRatio": 0.65
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:47.047Z",
+    "timestamp": "2026-11-29T22:36:04.724Z",
     "fromCache": false
   },
   "BNBUSDT:4h": {
     "symbol": "BNBUSDT",
     "interval": "4h",
-    "decision": "HOLD",
-    "confidence": 0,
-    "source": "merge-both-hold",
-    "reasoning": "Оба источника: HOLD",
+    "decision": "SELL",
+    "confidence": 50,
+    "source": "merge-classical",
+    "reasoning": "[Class] Классика: . AI: HOLD (62%)",
     "aiDecision": "HOLD",
     "aiConfidence": 62,
-    "classical": "HOLD",
-    "latencyMs": 1379,
-    "price": 550.98,
+    "classical": "SELL",
+    "latencyMs": 1432,
+    "price": 549.36,
     "indicators": {
-      "rsi": 45.1,
-      "adx": 17.6,
+      "rsi": 44.2,
+      "adx": 9.7,
       "trend": "bullish",
-      "atrPct": 1.23,
-      "volRatio": 0.18
+      "atrPct": 1.22,
+      "volRatio": 0.71
     },
     "params": null,
-    "timestamp": "2026-11-29T01:07:04.004Z",
+    "timestamp": "2026-11-29T22:36:13.701Z",
     "fromCache": false
   },
   "AVAXUSDT:4h": {
@@ -400,17 +400,17 @@
     "aiDecision": "HOLD",
     "aiConfidence": 62,
     "classical": "HOLD",
-    "latencyMs": 1620,
-    "price": 6.352,
+    "latencyMs": 1493,
+    "price": 6.308,
     "indicators": {
-      "rsi": 19.8,
-      "adx": 32.7,
+      "rsi": 28.7,
+      "adx": 26.5,
       "trend": "bearish",
-      "atrPct": 1.65,
-      "volRatio": 0.29
+      "atrPct": 1.74,
+      "volRatio": 0.72
     },
     "params": null,
-    "timestamp": "2026-11-29T13:06:42.842Z",
+    "timestamp": "2026-11-29T22:36:00.906Z",
     "fromCache": false
   }
 }

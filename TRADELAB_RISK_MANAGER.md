@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-11-29T13:06:32.915Z
+Generated: 2026-11-29T22:35:55.129Z
 Status: **NORMAL**
 
 ---
@@ -11,20 +11,20 @@ Status: **NORMAL**
 - **Next Action:** Normal operation. All risk limits within bounds.
 - **Entry Gate:** ✅ OPEN (all risk limits OK)
 - **Portfolio Stop-Loss:** ✅ OK
-- **Total PnL:** 869.65 USDT
+- **Total PnL:** 841.88 USDT
 
 ## Loss Windows (realized)
 
 | Window | PnL | Limit | Status |
 | --- | --- | --- | --- |
-| Daily (UTC) | 25.86 | -500 | ✅ |
-| Weekly (7d) | -139.74 | -2500 | ✅ |
-| Monthly | 869.65 | -5000 | ✅ |
-| Total (all time) | 869.65 | -5000 | ✅ |
+| Daily (UTC) | -1.92 | -500 | ✅ |
+| Weekly (7d) | -167.52 | -2500 | ✅ |
+| Monthly | 841.87 | -5000 | ✅ |
+| Total (all time) | 841.88 | -5000 | ✅ |
 
 ## Hard Exposure
 
-- **Open Notional:** 13528.81 USDT (max 30000)
+- **Open Notional:** 10003.63 USDT (max 30000)
 - **Status:** OK
 
 ## Active Locks
@@ -54,7 +54,7 @@ Status: **NORMAL**
 | LINKUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
 | DOTUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
 | AVAXUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
-| SOLUSDT | breakout | 2% | 200 | 7.12 | 53.8% | 95 |
+| SOLUSDT | breakout | 2% | 200 | 3.6 | 50% | 95 |
 | AVAXUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
 | DOTUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
 | LINKUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
@@ -82,11 +82,11 @@ Status: **NORMAL**
 
 ## Margin Monitor
 
-- **Margin Level:** 80.34%
-- **Total PnL:** 869.65 USDT
-- **Total Exposure:** 13528.81 USDT
+- **Margin Level:** 108.38%
+- **Total PnL:** 841.88 USDT
+- **Total Exposure:** 10003.63 USDT
 - **Warnings:**
-  - 🔴 margin_call: 80.34% (threshold: 100%)
+  - ⚠️ critical_margin: 108.38% (threshold: 110%)
 
 ## Statistics
 
