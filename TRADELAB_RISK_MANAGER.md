@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-11-29T22:35:55.129Z
+Generated: 2026-11-30T07:23:42.205Z
 Status: **NORMAL**
 
 ---
@@ -17,8 +17,8 @@ Status: **NORMAL**
 
 | Window | PnL | Limit | Status |
 | --- | --- | --- | --- |
-| Daily (UTC) | -1.92 | -500 | ✅ |
-| Weekly (7d) | -167.52 | -2500 | ✅ |
+| Daily (UTC) | 0.00 | -500 | ✅ |
+| Weekly (7d) | -26.32 | -2500 | ✅ |
 | Monthly | 841.87 | -5000 | ✅ |
 | Total (all time) | 841.88 | -5000 | ✅ |
 
