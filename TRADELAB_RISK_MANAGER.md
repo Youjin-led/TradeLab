@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-11-30T07:23:42.205Z
+Generated: 2026-11-30T21:01:15.260Z
 Status: **NORMAL**
 
 ---
@@ -18,13 +18,13 @@ Status: **NORMAL**
 | Window | PnL | Limit | Status |
 | --- | --- | --- | --- |
 | Daily (UTC) | 0.00 | -500 | ✅ |
-| Weekly (7d) | -26.32 | -2500 | ✅ |
+| Weekly (7d) | -3.23 | -2500 | ✅ |
 | Monthly | 841.87 | -5000 | ✅ |
 | Total (all time) | 841.88 | -5000 | ✅ |
 
 ## Hard Exposure
 
-- **Open Notional:** 10003.63 USDT (max 30000)
+- **Open Notional:** 11981.16 USDT (max 30000)
 - **Status:** OK
 
 ## Active Locks
@@ -61,20 +61,20 @@ Status: **NORMAL**
 
 ## Portfolio Heat
 
-- **Heat:** 0.4% / 5% max
+- **Heat:** 0.43% / 5% max
 - **Status:** NORMAL
 - **Recommendation:** Portfolio heat within normal range.
 
 ## Correlation Guard
 
 - **OK:** ❌
-- **Active Positions:** 14
-- **Sector Distribution:** {"alt_mid":5,"blue_chip":3,"alt_large":6}
+- **Active Positions:** 15
+- **Sector Distribution:** {"alt_mid":6,"blue_chip":3,"alt_large":6}
 - **Warnings:**
-  - ⚠️ alt_mid: 5 positions (max 3)
+  - ⚠️ alt_mid: 6 positions (max 3)
   - ⚠️ alt_large: 6 positions (max 3)
 - **Blocks:**
-  - 🚫 max_concurrent_positions: 14/3
+  - 🚫 max_concurrent_positions: 15/3
 
 ## Trailing Stops
 
@@ -82,11 +82,11 @@ Status: **NORMAL**
 
 ## Margin Monitor
 
-- **Margin Level:** 108.38%
+- **Margin Level:** 90.49%
 - **Total PnL:** 841.88 USDT
-- **Total Exposure:** 10003.63 USDT
+- **Total Exposure:** 11981.16 USDT
 - **Warnings:**
-  - ⚠️ critical_margin: 108.38% (threshold: 110%)
+  - 🔴 margin_call: 90.49% (threshold: 100%)
 
 ## Statistics
 
