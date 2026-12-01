@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-11-30T21:01:15.260Z
+Generated: 2026-12-01T15:18:18.314Z
 Status: **NORMAL**
 
 ---
@@ -11,20 +11,20 @@ Status: **NORMAL**
 - **Next Action:** Normal operation. All risk limits within bounds.
 - **Entry Gate:** ✅ OPEN (all risk limits OK)
 - **Portfolio Stop-Loss:** ✅ OK
-- **Total PnL:** 841.88 USDT
+- **Total PnL:** 188.28 USDT
 
 ## Loss Windows (realized)
 
 | Window | PnL | Limit | Status |
 | --- | --- | --- | --- |
-| Daily (UTC) | 0.00 | -500 | ✅ |
-| Weekly (7d) | -3.23 | -2500 | ✅ |
-| Monthly | 841.87 | -5000 | ✅ |
-| Total (all time) | 841.88 | -5000 | ✅ |
+| Daily (UTC) | -387.38 | -500 | ✅ |
+| Weekly (7d) | -656.83 | -2500 | ✅ |
+| Monthly | -387.38 | -5000 | ✅ |
+| Total (all time) | 188.28 | -5000 | ✅ |
 
 ## Hard Exposure
 
-- **Open Notional:** 11981.16 USDT (max 30000)
+- **Open Notional:** 0 USDT (max 30000)
 - **Status:** OK
 
 ## Active Locks
@@ -57,24 +57,24 @@ Status: **NORMAL**
 | SOLUSDT | breakout | 2% | 200 | 3.6 | 50% | 95 |
 | AVAXUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
 | DOTUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
-| LINKUSDT | breakout | 0.7% | 70 | N/A (need 10+ trades) | N/A | 95 |
+| LINKUSDT | breakout | 0.7% | 70 | 0 | 40% | 95 |
 
 ## Portfolio Heat
 
-- **Heat:** 0.43% / 5% max
+- **Heat:** 0.4% / 5% max
 - **Status:** NORMAL
 - **Recommendation:** Portfolio heat within normal range.
 
 ## Correlation Guard
 
 - **OK:** ❌
-- **Active Positions:** 15
-- **Sector Distribution:** {"alt_mid":6,"blue_chip":3,"alt_large":6}
+- **Active Positions:** 14
+- **Sector Distribution:** {"alt_mid":6,"blue_chip":3,"alt_large":5}
 - **Warnings:**
   - ⚠️ alt_mid: 6 positions (max 3)
-  - ⚠️ alt_large: 6 positions (max 3)
+  - ⚠️ alt_large: 5 positions (max 3)
 - **Blocks:**
-  - 🚫 max_concurrent_positions: 15/3
+  - 🚫 max_concurrent_positions: 14/3
 
 ## Trailing Stops
 
@@ -82,11 +82,9 @@ Status: **NORMAL**
 
 ## Margin Monitor
 
-- **Margin Level:** 90.49%
-- **Total PnL:** 841.88 USDT
-- **Total Exposure:** 11981.16 USDT
-- **Warnings:**
-  - 🔴 margin_call: 90.49% (threshold: 100%)
+- **Margin Level:** 606.21%
+- **Total PnL:** 188.28 USDT
+- **Total Exposure:** 1680.64 USDT
 
 ## Statistics
 

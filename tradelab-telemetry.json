@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T21:01:15.373Z",
+  "generatedAt": "2026-12-01T15:18:18.392Z",
   "summary": {
     "totalCandidates": 18,
-    "live": 15,
-    "quarantined": 2,
+    "live": 14,
+    "quarantined": 3,
     "rejected": 1,
     "readyForReview": 0
   },
@@ -30,11 +30,11 @@
       "avgPnlPerTrade": 11.79
     },
     "breakout": {
-      "totalPnl": 724.0004531988341,
-      "trades": 51,
-      "wins": 31,
-      "losses": 20,
-      "maxDd": 3.25,
+      "totalPnl": 70.40314010390537,
+      "trades": 59,
+      "wins": 32,
+      "losses": 27,
+      "maxDd": 3.76,
       "symbols": [
         "BTCUSDT",
         "ETHUSDT",
@@ -45,19 +45,19 @@
         "DOTUSDT",
         "AVAXUSDT"
       ],
-      "forwardPnl": 724.01,
-      "forwardTrades": 51,
+      "forwardPnl": 70.41,
+      "forwardTrades": 59,
       "avgHoldBars": 0,
       "totalHoldBars": 0,
-      "winRate": 60.8,
-      "avgPnlPerTrade": 14.2
+      "winRate": 54.2,
+      "avgPnlPerTrade": 1.19
     }
   },
   "byTimeOfDay": {
     "0": {
-      "pnl": 302.99,
-      "trades": 4,
-      "avgPnl": 75.75
+      "pnl": 276.81,
+      "trades": 5,
+      "avgPnl": 55.36
     },
     "1": {
       "pnl": 84.75,
@@ -65,9 +65,9 @@
       "avgPnl": 21.19
     },
     "2": {
-      "pnl": 571.66,
-      "trades": 7,
-      "avgPnl": 81.67
+      "pnl": 581.2,
+      "trades": 8,
+      "avgPnl": 72.65
     },
     "3": {
       "pnl": 0,
@@ -95,9 +95,9 @@
       "avgPnl": 0
     },
     "8": {
-      "pnl": 39.2,
-      "trades": 3,
-      "avgPnl": 13.07
+      "pnl": -515.85,
+      "trades": 8,
+      "avgPnl": -64.48
     },
     "9": {
       "pnl": -9.53,
@@ -130,9 +130,9 @@
       "avgPnl": 6.33
     },
     "15": {
-      "pnl": 52.84,
-      "trades": 7,
-      "avgPnl": 7.55
+      "pnl": -29.07,
+      "trades": 8,
+      "avgPnl": -3.63
     },
     "16": {
       "pnl": 81.54,
@@ -177,19 +177,19 @@
   },
   "byDayOfWeek": {
     "Sunday": {
-      "pnl": -77.35,
-      "trades": 2,
-      "avgPnl": -38.68
+      "pnl": -632.41,
+      "trades": 7,
+      "avgPnl": -90.34
     },
     "Monday": {
-      "pnl": 39.06,
-      "trades": 12,
-      "avgPnl": 3.25
+      "pnl": -42.85,
+      "trades": 13,
+      "avgPnl": -3.3
     },
     "Tuesday": {
-      "pnl": 141.41,
-      "trades": 5,
-      "avgPnl": 28.28
+      "pnl": 124.78,
+      "trades": 7,
+      "avgPnl": 17.83
     },
     "Wednesday": {
       "pnl": -144.9,
@@ -644,26 +644,82 @@
       "pnl": -43.19,
       "symbol": "SOLUSDT",
       "strategy": "breakout"
+    },
+    {
+      "time": "2026-11-30 20:00",
+      "equity": 10686.94,
+      "pnl": -154.93,
+      "symbol": "NEARUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-11-30 20:00",
+      "equity": 10575.66,
+      "pnl": -111.29,
+      "symbol": "DOTUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-01 00:00",
+      "equity": 10453.25,
+      "pnl": -122.41,
+      "symbol": "AVAXUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-01 02:00",
+      "equity": 10371.34,
+      "pnl": -81.91,
+      "symbol": "LINKUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-01 03:00",
+      "equity": 10380.88,
+      "pnl": 9.55,
+      "symbol": "DOTUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-01 08:00",
+      "equity": 10305.27,
+      "pnl": -75.61,
+      "symbol": "BTCUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-01 08:00",
+      "equity": 10214.45,
+      "pnl": -90.82,
+      "symbol": "ETHUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-01 08:00",
+      "equity": 10188.28,
+      "pnl": -26.18,
+      "symbol": "NEARUSDT",
+      "strategy": "breakout"
     }
   ],
   "riskAdjusted": {
-    "sharpeRatio": 4.007,
-    "sortinoRatio": 4.108,
-    "calmarRatio": 41.061,
-    "maxDrawdown": 5.87,
-    "avgDailyReturn": 0.9565,
-    "dailyVolatility": 3.7495,
-    "annualizedReturn": 241.04,
-    "totalTrades": 61
+    "sharpeRatio": 1.477,
+    "sortinoRatio": 1.45,
+    "calmarRatio": 8.533,
+    "maxDrawdown": 11.17,
+    "avgDailyReturn": 0.3781,
+    "dailyVolatility": 3.9574,
+    "annualizedReturn": 95.29,
+    "totalTrades": 69
   },
   "distribution": {
-    "totalTrades": 61,
+    "totalTrades": 69,
     "pnls": {
-      "min": -134.82,
+      "min": -154.93,
       "max": 215.76,
-      "median": 14.83,
-      "avg": 13.8,
-      "stdDev": 72.43
+      "median": 6.33,
+      "avg": 2.73,
+      "stdDev": 76.51
     },
     "holdTime": {
       "avgBars": 0,
@@ -671,8 +727,8 @@
       "maxBars": 0
     },
     "streaks": {
-      "maxWinStreak": 7,
-      "maxLossStreak": 3
+      "maxWinStreak": 6,
+      "maxLossStreak": 4
     }
   }
 }

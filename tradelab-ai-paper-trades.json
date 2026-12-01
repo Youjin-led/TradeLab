@@ -1,45 +1,45 @@
 {
-  "balance": 4741.180551212716,
+  "balance": 4460.557706557783,
   "peak": 10957.982386498861,
   "positions": [
     {
+      "symbol": "ARBUSDT",
+      "interval": "1h",
+      "side": "LONG",
+      "entry": 0.11629,
+      "qty": 26340.00322782824,
+      "notional": 3063.078975364146,
+      "fee": 1.2252315901456585,
+      "openedAt": "2026-12-01T15:18:40.116Z",
+      "aiConfidence": 75,
+      "aiReasoning": "TF agree: Bullish trend confirmed: price above SMA20 (0.11576) and SMA | Price 0.11629 is above SMA20 (0.111979) and SMA50 (0.112669)",
+      "atrPct": 2.869058879893862
+    },
+    {
+      "symbol": "NEARUSDT",
+      "interval": "1h",
+      "side": "LONG",
+      "entry": 3.188,
+      "qty": 470.7994661005118,
+      "notional": 1500.9086979284316,
+      "fee": 0.6003634791713727,
+      "openedAt": "2026-12-01T15:18:40.116Z",
+      "aiConfidence": 61,
+      "aiReasoning": "4h only: Bullish trend with price above SMA20 (3.027) and SMA50 (3.004), MACD positive at 0.047, ADX 35.1 con",
+      "atrPct": 3.544542032622331
+    },
+    {
       "symbol": "ETHUSDT",
       "interval": "1h",
-      "side": "SHORT",
-      "entry": 1662.05,
-      "qty": 1.6038235079629926,
-      "notional": 2665.6348614098915,
-      "fee": 1.0662539445639567,
-      "openedAt": "2026-11-27T23:58:33.986Z",
-      "aiConfidence": 73,
-      "aiReasoning": "TF agree: Price (1662.05) is below both SMA20 (1697.61) and SMA50 (169 | Price 1662 is below SMA20 (1683.8) and SMA50 (1691.9), trend",
-      "atrPct": 2.2699162394117436
-    },
-    {
-      "symbol": "XRPUSDT",
-      "interval": "1h",
-      "side": "SHORT",
-      "entry": 0.9446,
-      "qty": 1688.8989477978423,
-      "notional": 1595.333946089842,
-      "fee": 0.6381335784359368,
-      "openedAt": "2026-11-28T07:32:42.237Z",
-      "aiConfidence": 56,
-      "aiReasoning": "1h only: Price 0.9445 is below both SMA20 (0.95036) and SMA50 (0.954544), trend is bearish and market phase i",
-      "atrPct": 1.9418650373551913
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "interval": "1h",
-      "side": "SHORT",
-      "entry": 6.53,
-      "qty": 193.0036473829977,
-      "notional": 1260.3138174109752,
-      "fee": 0.5041255269643901,
-      "openedAt": "2026-11-28T07:32:42.237Z",
-      "aiConfidence": 56,
-      "aiReasoning": "4h only: Price 6.53 is below both SMA20 (6.60) and SMA50 (6.63), trend is bearish, MACD is negative (-0.0056)",
-      "atrPct": 1.9886239334937632
+      "side": "LONG",
+      "entry": 1690.91,
+      "qty": 0.7012306221877339,
+      "notional": 1185.7178713634612,
+      "fee": 0.4742871485453845,
+      "openedAt": "2026-12-01T15:18:40.116Z",
+      "aiConfidence": 59,
+      "aiReasoning": "4h only: Price 1690.91 is above both SMA20 (1661.19) and SMA50 (1678.65), MACD positive (2.07), RSI 59.2 in b",
+      "atrPct": 2.3201370014624434
     }
   ],
   "closedTrades": [
@@ -680,10 +680,43 @@
       "reason": "AI SELL signal",
       "openedAt": "2026-11-26T13:41:43.215Z",
       "closedAt": "2026-11-28T07:32:49.931Z"
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "side": "SHORT",
+      "interval": "1h",
+      "entry": 6.53,
+      "exit": 6.545,
+      "pnl": -3.399180237709294,
+      "reason": "timeout 80h (maxHoldHours)",
+      "openedAt": "2026-11-28T07:32:42.237Z",
+      "closedAt": "2026-12-01T15:18:40.498Z"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SHORT",
+      "interval": "1h",
+      "entry": 0.9446,
+      "exit": 0.9479,
+      "pnl": -6.211500106168765,
+      "reason": "timeout 80h (maxHoldHours)",
+      "openedAt": "2026-11-28T07:32:42.237Z",
+      "closedAt": "2026-12-01T15:18:41.670Z"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "SHORT",
+      "interval": "1h",
+      "entry": 1662.05,
+      "exit": 1687.94,
+      "pnl": -42.58924456572599,
+      "reason": "timeout 87h (maxHoldHours)",
+      "openedAt": "2026-11-27T23:58:33.986Z",
+      "closedAt": "2026-12-01T15:18:42.837Z"
     }
   ],
-  "totalPnl": 262.46317612342165,
+  "totalPnl": 210.26325121381763,
   "wins": 27,
-  "losses": 31,
+  "losses": 34,
   "marketDataSource": "okx-swap"
 }
