@@ -1,5 +1,5 @@
 {
-  "balance": 4460.557706557783,
+  "balance": 4147.230137482113,
   "peak": 10957.982386498861,
   "positions": [
     {
@@ -16,19 +16,6 @@
       "atrPct": 2.869058879893862
     },
     {
-      "symbol": "NEARUSDT",
-      "interval": "1h",
-      "side": "LONG",
-      "entry": 3.188,
-      "qty": 470.7994661005118,
-      "notional": 1500.9086979284316,
-      "fee": 0.6003634791713727,
-      "openedAt": "2026-12-01T15:18:40.116Z",
-      "aiConfidence": 61,
-      "aiReasoning": "4h only: Bullish trend with price above SMA20 (3.027) and SMA50 (3.004), MACD positive at 0.047, ADX 35.1 con",
-      "atrPct": 3.544542032622331
-    },
-    {
       "symbol": "ETHUSDT",
       "interval": "1h",
       "side": "LONG",
@@ -40,6 +27,19 @@
       "aiConfidence": 59,
       "aiReasoning": "4h only: Price 1690.91 is above both SMA20 (1661.19) and SMA50 (1678.65), MACD positive (2.07), RSI 59.2 in b",
       "atrPct": 2.3201370014624434
+    },
+    {
+      "symbol": "SUIUSDT",
+      "interval": "1h",
+      "side": "LONG",
+      "entry": 0.6756,
+      "qty": 2630.8234822900995,
+      "notional": 1777.3843446351912,
+      "fee": 0.7109537378540765,
+      "openedAt": "2026-12-02T13:43:22.883Z",
+      "aiConfidence": 72,
+      "aiReasoning": "TF agree: Price 0.6755 above SMA20 (0.67163) and SMA50 (0.669256), tre | Price above SMA20 (0.6655) and SMA50 (0.6626) with bullish t",
+      "atrPct": 2.121923369703123
     }
   ],
   "closedTrades": [
@@ -713,10 +713,21 @@
       "reason": "timeout 87h (maxHoldHours)",
       "openedAt": "2026-11-27T23:58:33.986Z",
       "closedAt": "2026-12-01T15:18:42.837Z"
+    },
+    {
+      "symbol": "NEARUSDT",
+      "side": "LONG",
+      "interval": "1h",
+      "entry": 3.188,
+      "exit": 3.111,
+      "pnl": -36.851922368910756,
+      "reason": "Stop loss 2.1% (ATR*1.5=1.4%)",
+      "openedAt": "2026-12-01T15:18:40.116Z",
+      "closedAt": "2026-12-02T13:43:28.410Z"
     }
   ],
-  "totalPnl": 210.26325121381763,
+  "totalPnl": 173.41132884490688,
   "wins": 27,
-  "losses": 34,
+  "losses": 35,
   "marketDataSource": "okx-swap"
 }
