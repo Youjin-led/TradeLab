@@ -1,5 +1,5 @@
 {
-  "balance": 4147.230137482113,
+  "balance": 4333.102130300124,
   "peak": 10957.982386498861,
   "positions": [
     {
@@ -16,30 +16,30 @@
       "atrPct": 2.869058879893862
     },
     {
-      "symbol": "ETHUSDT",
+      "symbol": "DOGEUSDT",
       "interval": "1h",
-      "side": "LONG",
-      "entry": 1690.91,
-      "qty": 0.7012306221877339,
-      "notional": 1185.7178713634612,
-      "fee": 0.4742871485453845,
-      "openedAt": "2026-12-01T15:18:40.116Z",
-      "aiConfidence": 59,
-      "aiReasoning": "4h only: Price 1690.91 is above both SMA20 (1661.19) and SMA50 (1678.65), MACD positive (2.07), RSI 59.2 in b",
-      "atrPct": 2.3201370014624434
+      "side": "SHORT",
+      "entry": 0.05569,
+      "qty": 26181.035504932843,
+      "notional": 1458.0218672697101,
+      "fee": 0.583208746907884,
+      "openedAt": "2026-12-03T17:58:46.516Z",
+      "aiConfidence": 61,
+      "aiReasoning": "1h only: Price below SMA20 (0.05617) and SMA50 (0.05787), trend bearish, MACD negative, RSI 38.2 falling, mar",
+      "atrPct": 2.843547187235461
     },
     {
-      "symbol": "SUIUSDT",
+      "symbol": "BTCUSDT",
       "interval": "1h",
-      "side": "LONG",
-      "entry": 0.6756,
-      "qty": 2630.8234822900995,
-      "notional": 1777.3843446351912,
-      "fee": 0.7109537378540765,
-      "openedAt": "2026-12-02T13:43:22.883Z",
-      "aiConfidence": 72,
-      "aiReasoning": "TF agree: Price 0.6755 above SMA20 (0.67163) and SMA50 (0.669256), tre | Price above SMA20 (0.6655) and SMA50 (0.6626) with bullish t",
-      "atrPct": 2.121923369703123
+      "side": "SHORT",
+      "entry": 52858,
+      "qty": 0.02179116264601519,
+      "notional": 1151.8372751430709,
+      "fee": 0.4607349100572284,
+      "openedAt": "2026-12-03T17:58:46.516Z",
+      "aiConfidence": 56,
+      "aiReasoning": "4h only: Price (52858) is well below SMA20 (58702) and SMA50 (59510) with a bearish trend, MACD deeply negati",
+      "atrPct": 3.1550974849056517
     }
   ],
   "closedTrades": [
@@ -724,10 +724,32 @@
       "reason": "Stop loss 2.1% (ATR*1.5=1.4%)",
       "openedAt": "2026-12-01T15:18:40.116Z",
       "closedAt": "2026-12-02T13:43:28.410Z"
+    },
+    {
+      "symbol": "SUIUSDT",
+      "side": "LONG",
+      "interval": "1h",
+      "entry": 0.6756,
+      "exit": 0.6369,
+      "pnl": -102.52382250248081,
+      "reason": "Stop loss 4.2% (ATR*1.5=2.8%)",
+      "openedAt": "2026-12-02T13:43:22.883Z",
+      "closedAt": "2026-12-03T17:58:48.117Z"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "side": "LONG",
+      "interval": "1h",
+      "entry": 1690.91,
+      "exit": 1599.11,
+      "pnl": -64.84725826537948,
+      "reason": "Stop loss 3.5% (ATR*1.5=2.3%)",
+      "openedAt": "2026-12-01T15:18:40.116Z",
+      "closedAt": "2026-12-03T17:58:50.915Z"
     }
   ],
-  "totalPnl": 173.41132884490688,
+  "totalPnl": 6.040248077046584,
   "wins": 27,
-  "losses": 35,
+  "losses": 37,
   "marketDataSource": "okx-swap"
 }
