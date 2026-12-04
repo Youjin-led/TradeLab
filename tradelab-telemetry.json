@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-04T10:10:04.958Z",
+  "generatedAt": "2026-12-04T20:34:07.113Z",
   "summary": {
     "totalCandidates": 18,
-    "live": 12,
-    "quarantined": 4,
+    "live": 11,
+    "quarantined": 5,
     "rejected": 2,
     "readyForReview": 0
   },
@@ -30,10 +30,10 @@
       "avgPnlPerTrade": 13.39
     },
     "breakout": {
-      "totalPnl": -153.6813736561473,
-      "trades": 64,
-      "wins": 33,
-      "losses": 31,
+      "totalPnl": -223.7706820987454,
+      "trades": 66,
+      "wins": 34,
+      "losses": 32,
       "maxDd": 3.76,
       "symbols": [
         "BTCUSDT",
@@ -45,12 +45,12 @@
         "DOTUSDT",
         "AVAXUSDT"
       ],
-      "forwardPnl": -153.67999999999995,
-      "forwardTrades": 64,
+      "forwardPnl": -223.76999999999995,
+      "forwardTrades": 66,
       "avgHoldBars": 0,
       "totalHoldBars": 0,
-      "winRate": 51.6,
-      "avgPnlPerTrade": -2.4
+      "winRate": 51.5,
+      "avgPnlPerTrade": -3.39
     }
   },
   "byTimeOfDay": {
@@ -115,9 +115,9 @@
       "avgPnl": 93.9
     },
     "12": {
-      "pnl": 183.51,
-      "trades": 10,
-      "avgPnl": 18.35
+      "pnl": 82.57,
+      "trades": 11,
+      "avgPnl": 7.51
     },
     "13": {
       "pnl": -15.44,
@@ -130,9 +130,9 @@
       "avgPnl": 6.33
     },
     "15": {
-      "pnl": -29.07,
-      "trades": 8,
-      "avgPnl": -3.63
+      "pnl": 1.79,
+      "trades": 9,
+      "avgPnl": 0.2
     },
     "16": {
       "pnl": 81.54,
@@ -197,14 +197,14 @@
       "avgPnl": -16.5
     },
     "Thursday": {
-      "pnl": 142.94,
-      "trades": 9,
-      "avgPnl": 15.88
+      "pnl": 41.99,
+      "trades": 10,
+      "avgPnl": 4.2
     },
     "Friday": {
-      "pnl": 102.33,
-      "trades": 17,
-      "avgPnl": 6.02
+      "pnl": 133.19,
+      "trades": 18,
+      "avgPnl": 7.4
     },
     "Saturday": {
       "pnl": 414.31,
@@ -742,26 +742,40 @@
       "pnl": -53.72,
       "symbol": "AVAXUSDT",
       "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-04 12:00",
+      "equity": 9892.64,
+      "pnl": -100.95,
+      "symbol": "NEARUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-04 19:00",
+      "equity": 9923.5,
+      "pnl": 30.86,
+      "symbol": "DOTUSDT",
+      "strategy": "breakout"
     }
   ],
   "riskAdjusted": {
-    "sharpeRatio": 0.743,
-    "sortinoRatio": 0.715,
-    "calmarRatio": 3.856,
-    "maxDrawdown": 12.86,
-    "avgDailyReturn": 0.1969,
-    "dailyVolatility": 3.9927,
-    "annualizedReturn": 49.61,
-    "totalTrades": 75
+    "sharpeRatio": 0.37,
+    "sortinoRatio": 0.347,
+    "calmarRatio": 1.922,
+    "maxDrawdown": 13.74,
+    "avgDailyReturn": 0.1048,
+    "dailyVolatility": 4.0634,
+    "annualizedReturn": 26.42,
+    "totalTrades": 77
   },
   "distribution": {
-    "totalTrades": 75,
+    "totalTrades": 77,
     "pnls": {
       "min": -154.93,
       "max": 215.76,
       "median": 3.97,
-      "avg": -0.09,
-      "stdDev": 75.85
+      "avg": -0.99,
+      "stdDev": 75.81
     },
     "holdTime": {
       "avgBars": 0,

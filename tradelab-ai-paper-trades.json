@@ -1,20 +1,7 @@
 {
-  "balance": 4333.102130300124,
+  "balance": 8762.203011470283,
   "peak": 10957.982386498861,
   "positions": [
-    {
-      "symbol": "ARBUSDT",
-      "interval": "1h",
-      "side": "LONG",
-      "entry": 0.11629,
-      "qty": 26340.00322782824,
-      "notional": 3063.078975364146,
-      "fee": 1.2252315901456585,
-      "openedAt": "2026-12-01T15:18:40.116Z",
-      "aiConfidence": 75,
-      "aiReasoning": "TF agree: Bullish trend confirmed: price above SMA20 (0.11576) and SMA | Price 0.11629 is above SMA20 (0.111979) and SMA50 (0.112669)",
-      "atrPct": 2.869058879893862
-    },
     {
       "symbol": "DOGEUSDT",
       "interval": "1h",
@@ -27,19 +14,6 @@
       "aiConfidence": 61,
       "aiReasoning": "1h only: Price below SMA20 (0.05617) and SMA50 (0.05787), trend bearish, MACD negative, RSI 38.2 falling, mar",
       "atrPct": 2.843547187235461
-    },
-    {
-      "symbol": "BTCUSDT",
-      "interval": "1h",
-      "side": "SHORT",
-      "entry": 52858,
-      "qty": 0.02179116264601519,
-      "notional": 1151.8372751430709,
-      "fee": 0.4607349100572284,
-      "openedAt": "2026-12-03T17:58:46.516Z",
-      "aiConfidence": 56,
-      "aiReasoning": "4h only: Price (52858) is well below SMA20 (58702) and SMA50 (59510) with a bearish trend, MACD deeply negati",
-      "atrPct": 3.1550974849056517
     }
   ],
   "closedTrades": [
@@ -746,10 +720,32 @@
       "reason": "Stop loss 3.5% (ATR*1.5=2.3%)",
       "openedAt": "2026-12-01T15:18:40.116Z",
       "closedAt": "2026-12-03T17:58:50.915Z"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "SHORT",
+      "interval": "1h",
+      "entry": 52858,
+      "exit": 48318.5,
+      "pnl": 98.46024792152872,
+      "reason": "Take profit 7.3% (ATR*3=2.4%)",
+      "openedAt": "2026-12-03T17:58:46.516Z",
+      "closedAt": "2026-12-04T20:34:23.456Z"
+    },
+    {
+      "symbol": "ARBUSDT",
+      "side": "LONG",
+      "interval": "1h",
+      "entry": 0.11629,
+      "exit": 0.12073,
+      "pnl": 115.72438274141173,
+      "reason": "timeout 77h (maxHoldHours)",
+      "openedAt": "2026-12-01T15:18:40.116Z",
+      "closedAt": "2026-12-04T20:34:27.573Z"
     }
   ],
-  "totalPnl": 6.040248077046584,
-  "wins": 27,
+  "totalPnl": 220.22487873998705,
+  "wins": 29,
   "losses": 37,
   "marketDataSource": "okx-swap"
 }

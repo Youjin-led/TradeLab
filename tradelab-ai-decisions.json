@@ -1,175 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T02:49:32.641Z",
-    "symbol": "BNBUSDT",
-    "interval": "4h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 62,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 1578,
-    "aiReasoning": "Price 551.05 sits below both SMA20 (548.49) and SMA50 (569.90), trend bearish, MACD negative (-2.12) — bearish factors present. However ADX=35.3 with price above SMA20 and market phase trending-up creates conflict, and we already hold a BNB SHORT at 568.94 (in profit). Rule 4/7 caution against adding opposing exposure; volume is weak (0.54x) and RSI neutral at 51.2. No clean edge to add a new position — hold existing short.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:35.051Z",
-    "symbol": "JUPUSDT",
-    "interval": "4h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 62,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 1963,
-    "aiReasoning": "Already short JUPUSDT from 0.2404, so no new entry (rule 7). Indicators conflict: MACD positive and market phase trending-up, but trend labeled bearish and price below SMA50 (0.2414) while above SMA20 (0.2256). ADX 31.1 with price below SMA50 keeps SELL allowed but weak; volume 0.35x shows no conviction. RSI 65.6 near overbought limits upside. Holding existing short, no add.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:37.244Z",
-    "symbol": "SOLUSDT",
-    "interval": "1h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 62,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 1750,
-    "aiReasoning": "Price 71.05 is below both SMA20 (73.04) and SMA50 (71.40), MACD is positive but fading, and the last candle closed at the low with market phase trending-down. ADX 38.9 with SMA20 > SMA50 means SELL is forbidden by rule 4, and price below both MAs plus weak RSI 44.7 rules out a BUY. Conflicting signals and strong-trend block force HOLD.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:39.893Z",
-    "symbol": "SEIUSDT",
-    "interval": "1h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 58,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 2209,
-    "aiReasoning": "Price 0.03371 sits below both SMA20 (0.034753) and SMA50 (0.034464), and the market phase is trending-down, which leans bearish. However, MACD is marginally positive (0.000016), RSI at 39.6 is not confirming a clean downtrend breakdown, and volume is only 0.5x average, showing weak conviction. ADX 25.5 is borderline trending with no strong directional edge, and price is still above support 0.03343. With 2/3 positions already open and both existing trades short, adding another short here offers poor risk/reward near support. Signals conflict, so HOLD is appropriate.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:42.170Z",
-    "symbol": "OPUSDT",
-    "interval": "1h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 58,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 1836,
-    "aiReasoning": "Price 0.07029 sits below both SMA20 (0.071419) and SMA50 (0.071151), and MACD is negative, giving a mild bearish tilt. However, ADX=21 is weak/choppy, trend labeled bullish, RSI 45.8 is neutral, volume is thin (0.59x), and price is holding above support 0.06912. Signals conflict with no clear momentum, and portfolio already has 2/3 positions with correlated short exposure. No edge to justify a new position.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:44.168Z",
-    "symbol": "BTCUSDT",
-    "interval": "4h",
-    "aiDecision": "SELL",
-    "aiConfidence": 62,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 1557,
-    "aiReasoning": "Price (60228) is below both SMA20 (60207.8) and SMA50 (62196.5), trend is bearish, and MACD momentum is fading despite being positive. ADX 27.6 confirms a trending market but SMA20 < SMA50 so SELL is permitted (rule 4 not triggered). RSI 49.4 is neutral-to-soft, Bollinger position above-mid but rolling over, and last candle broke down to 60200 on weak volume (0.56x). Two bearish confirmations: price below both MAs and falling trend. Portfolio has room (2/3) and no BTCUSDT position.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-fallback",
-    "mergedReasoning": "Неопределенное состояние",
-    "validationValid": true,
-    "validationReasons": [
-      "прошло все проверки"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:47.075Z",
-    "symbol": "SOLUSDT",
-    "interval": "4h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 58,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 2476,
-    "aiReasoning": "Price 71.03 sits below SMA50 (71.86) but above SMA20 (70.52), with bearish trend label conflicting against MACD>0 and market phase trending-up — mixed signals. ADX 36.7 is strong but SMA20<SMA50, so BUY is forbidden by rule 4; SELL is also weak since price is above SMA20 and MACD is positive. Volume 0.76x is thin, RSI 51.7 neutral, and portfolio already has 2/3 slots with correlated short exposure. No edge — stand aside.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:49.683Z",
-    "symbol": "NEARUSDT",
-    "interval": "4h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 58,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 2166,
-    "aiReasoning": "Price 2.955 sits below SMA20 (2.921? no—above SMA20 but below SMA50 3.097), MACD slightly negative, trend labeled bearish, and volume is weak (0.51x). ADX 29.6 confirms a trend, but price is below SMA50 so rule 4 forbids SELL only if ADX>=40; here ADX<40. Still, bullish confirmation is insufficient (below SMA50, MACD<0) and bearish confirmation is weak (above SMA20, RSI 57 neutral, no breakdown). Conflicting signals plus 2/3 portfolio slots already used favor HOLD.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:52.463Z",
-    "symbol": "DOTUSDT",
-    "interval": "4h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 58,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 2346,
-    "aiReasoning": "Price 0.6737 sits above SMA20 (0.6609) but below SMA50 (0.6959), with the broader trend labeled bearish — conflicting signals. MACD is negative (-0.0039) yet RSI at 59 is neutral-bullish, and ADX 38.5 confirms a strong trend while SMA20 < SMA50, which forbids a BUY under rule 4. Volume is weak (0.49x) and the last candles show rejection from the 0.72 spike, so no clean breakout. With 2/3 positions already open and both existing trades short, adding exposure here is unattractive. Staying flat until price reclaims SMA50 or breaks resistance at 0.748.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
-    "timestamp": "2026-11-24T02:49:54.660Z",
-    "symbol": "AVAXUSDT",
-    "interval": "4h",
-    "aiDecision": "HOLD",
-    "aiConfidence": 58,
-    "aiSource": "ai-deepseek",
-    "aiLatencyMs": 1762,
-    "aiReasoning": "Conflicting signals: price (6.753) sits above SMA20 (6.627) but below SMA50 (6.882), while the stated trend is bearish and MACD is only marginally positive. RSI 55.9 is neutral, ADX 29.4 shows trend but price is below SMA50 so rule 4 forbids a BUY against the prevailing bearish trend, and volume is weak (0.42x). No clean edge either way; wait for a break above 7.313 or below 6.008.",
-    "mergedDecision": "HOLD",
-    "mergedSource": "merge-both-hold",
-    "mergedReasoning": "Оба источника: HOLD",
-    "validationValid": true,
-    "validationReasons": [
-      "HOLD — пропуск"
-    ]
-  },
-  {
     "timestamp": "2026-11-24T14:41:14.184Z",
     "symbol": "BNBUSDT",
     "interval": "4h",
@@ -3391,6 +3221,176 @@
     "aiSource": "ai-deepseek",
     "aiLatencyMs": 1040,
     "aiReasoning": "Price (1.088) is below both SMA20 (1.105) and SMA50 (1.132) with a bearish trend, but ADX=15.3 signals a weak/choppy market with no real trend to trade. MACD is slightly positive while RSI=43.5 is neutral, and volume is extremely thin (0.09x), giving conflicting signals. Portfolio is full (3/3) and PnL is negative, so no new exposure is warranted.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:08.259Z",
+    "symbol": "BTCUSDT",
+    "interval": "4h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 62,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 908,
+    "aiReasoning": "Strong downtrend (ADX 53.4, price below SMA20/SMA50, MACD deeply negative) would normally favor SELL, but rule 4 forbids BUY/SELL against strong trend and portfolio is already full (3/3) with an existing BTCUSDT SHORT. RSI 22.7 is oversold, suggesting bounce risk, and volume is thin (0.47x). No fresh entry warranted; hold existing short.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:09.790Z",
+    "symbol": "BNBUSDT",
+    "interval": "4h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 72,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 1093,
+    "aiReasoning": "Strong downtrend confirmed (ADX=47, price below SMA20/SMA50, MACD<0), but RSI=23.2 is deeply oversold and price is sitting near support 470.58 after a sharp drop, raising bounce risk. Rule 4 hard block: ADX>=40 and SMA20<SMA50 forbids BUY; also portfolio is full (3/3) and already short BNBUSDT, so no new entry. Holding existing short is prudent; no fresh add.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:11.012Z",
+    "symbol": "AVAXUSDT",
+    "interval": "4h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 62,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 800,
+    "aiReasoning": "Price below SMA20/SMA50 with bearish trend and MACD<0 supports downside, but ADX 33.4 with price below SMA50 blocks fresh SELL per rule 4, and portfolio is full with an existing AVAX short. RSI 33.5 near oversold and volume 0.58x suggest limited fresh downside edge. Hold existing position, no new entry.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:12.405Z",
+    "symbol": "JUPUSDT",
+    "interval": "4h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 62,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 971,
+    "aiReasoning": "Bearish alignment (price below SMA20/SMA50, MACD<0, falling trend) would favor SELL, but ADX=30.5 with price below SMA50 and weak volume (0.31x) plus portfolio full (3/3) and already short-heavy exposure argue against adding risk. RSI 37.3 is near oversold, raising bounce risk. Rule 7 (full portfolio) and conflicting momentum favor standing aside.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:14.161Z",
+    "symbol": "DOTUSDT",
+    "interval": "4h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 62,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 1328,
+    "aiReasoning": "Price (0.5699) is below both SMA20 (0.6359) and SMA50 (0.6472) with bearish trend and MACD<0, which favors SELL. However, RSI14=29.9 is at oversold threshold, price is sitting just above support 0.5605, volume is very thin (0.33x), and ADX=38.1 with SMA20<SMA50 forbids a BUY but the oversold/support proximity makes a fresh SELL chase risky. Portfolio is also full (3/3) with open shorts, so no new exposure. Conflicting signals warrant HOLD.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:15.822Z",
+    "symbol": "ATOMUSDT",
+    "interval": "1h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 62,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 1234,
+    "aiReasoning": "Bearish alignment (price below SMA20/SMA50, MACD<0, falling trend) would normally favor SELL, but RSI=19.8 is deeply oversold and price is sitting just above support 1.031 after a sharp drop, raising bounce risk. ADX=18.8 signals weak/choppy trend, and portfolio is full (3/3) with all existing positions short, so adding correlated downside exposure is unattractive. Mixed/conflicting signals warrant standing aside.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:17.166Z",
+    "symbol": "SEIUSDT",
+    "interval": "1h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 62,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 920,
+    "aiReasoning": "Bearish alignment (price below SMA20/SMA50, MACD<0, trend bearish) would normally favor SELL, but ADX=16.3 signals weak/choppy trend and RSI=27.5 is oversold, raising bounce risk. Portfolio is full (3/3) with existing shorts and negative PnL, so per rule 7 prefer HOLD. No fresh news or funding data to add conviction.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:18.435Z",
+    "symbol": "OPUSDT",
+    "interval": "1h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 55,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 840,
+    "aiReasoning": "Price below SMA20 and SMA50 with bearish trend and MACD<0 would favor SELL, but ADX=18 signals weak/choppy conditions (rule 3), RSI=31.7 is near oversold and not clearly ticking down, and portfolio is full at 3/3 with all positions SHORT (rule 7). Conflicting/weak setup warrants HOLD.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:20.110Z",
+    "symbol": "SOLUSDT",
+    "interval": "4h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 72,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 1252,
+    "aiReasoning": "Strong downtrend confirmed: ADX=41 with SMA20(68.72) < SMA50(70.53) and price well below both, so rule 4 forbids BUY. SELL is also blocked because portfolio is full (3/3) and rule 7 prefers HOLD; additionally RSI=29.1 is oversold and volume is thin (0.46x), raising bounce risk. Bearish alignment (MACD<0, falling trend, below-mid BB) supports the downtrend but no fresh entry is warranted.",
+    "mergedDecision": "HOLD",
+    "mergedSource": "merge-both-hold",
+    "mergedReasoning": "Оба источника: HOLD",
+    "validationValid": true,
+    "validationReasons": [
+      "HOLD — пропуск"
+    ]
+  },
+  {
+    "timestamp": "2026-12-04T20:34:21.678Z",
+    "symbol": "DOTUSDT",
+    "interval": "1h",
+    "aiDecision": "HOLD",
+    "aiConfidence": 72,
+    "aiSource": "ai-deepseek",
+    "aiLatencyMs": 1141,
+    "aiReasoning": "Strong downtrend confirmed: ADX 41.9 with SMA20 (0.59837) below SMA50 (0.625678) and price below both, so rule 4 forbids BUY. A SELL is tempting (MACD<0, bearish trend, RSI 23.2 oversold), but RSI is deeply oversold near support 0.5605 and price is bouncing off lows, making a fresh short poor risk/reward. Portfolio is also full (3/3) with all shorts, so no room to add. HOLD is the compliant, prudent call.",
     "mergedDecision": "HOLD",
     "mergedSource": "merge-both-hold",
     "mergedReasoning": "Оба источника: HOLD",
