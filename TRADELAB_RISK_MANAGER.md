@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-12-03T17:58:29.070Z
+Generated: 2026-12-04T10:10:04.872Z
 Status: **NORMAL**
 
 ---
@@ -17,14 +17,14 @@ Status: **NORMAL**
 
 | Window | PnL | Limit | Status |
 | --- | --- | --- | --- |
-| Daily (UTC) | -194.69 | -500 | ✅ |
-| Weekly (7d) | -1053.95 | -2500 | ✅ |
+| Daily (UTC) | 0.00 | -500 | ✅ |
+| Weekly (7d) | -960.69 | -2500 | ✅ |
 | Monthly | -582.07 | -5000 | ✅ |
 | Total (all time) | -6.41 | -5000 | ✅ |
 
 ## Hard Exposure
 
-- **Open Notional:** 3199.01 USDT (max 30000)
+- **Open Notional:** 4382.94 USDT (max 30000)
 - **Status:** OK
 
 ## Active Locks
@@ -82,9 +82,9 @@ Status: **NORMAL**
 
 ## Margin Monitor
 
-- **Margin Level:** 312.4%
+- **Margin Level:** 228.01%
 - **Total PnL:** -6.41 USDT
-- **Total Exposure:** 3199.01 USDT
+- **Total Exposure:** 4382.94 USDT
 
 ## Statistics
 
