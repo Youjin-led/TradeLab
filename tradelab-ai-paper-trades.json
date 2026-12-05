@@ -1,19 +1,45 @@
 {
-  "balance": 8762.203011470283,
+  "balance": 5161.826820055301,
   "peak": 10957.982386498861,
   "positions": [
     {
-      "symbol": "DOGEUSDT",
+      "symbol": "INJUSDT",
       "interval": "1h",
       "side": "SHORT",
-      "entry": 0.05569,
-      "qty": 26181.035504932843,
-      "notional": 1458.0218672697101,
-      "fee": 0.583208746907884,
-      "openedAt": "2026-12-03T17:58:46.516Z",
+      "entry": 4.937,
+      "qty": 445.3262785556269,
+      "notional": 2198.5758372291302,
+      "fee": 0.8794303348916521,
+      "openedAt": "2026-12-05T06:59:28.246Z",
       "aiConfidence": 61,
-      "aiReasoning": "1h only: Price below SMA20 (0.05617) and SMA50 (0.05787), trend bearish, MACD negative, RSI 38.2 falling, mar",
-      "atrPct": 2.843547187235461
+      "aiReasoning": "4h only: Price (4.937) is well below SMA20 (5.94) and SMA50 (6.08) with a confirmed bearish trend and MACD ne",
+      "atrPct": 8.304638444399433
+    },
+    {
+      "symbol": "ETHUSDT",
+      "interval": "1h",
+      "side": "SHORT",
+      "entry": 1406.08,
+      "qty": 1.2352603773690067,
+      "notional": 1736.874911411013,
+      "fee": 0.6947499645644053,
+      "openedAt": "2026-12-05T06:59:28.246Z",
+      "aiConfidence": 56,
+      "aiReasoning": "4h only: Price (1406) is well below SMA20 (1579) and SMA50 (1633), trend is bearish, MACD is deeply negative ",
+      "atrPct": 5.474947574614737
+    },
+    {
+      "symbol": "SUIUSDT",
+      "interval": "1h",
+      "side": "SHORT",
+      "entry": 0.5631,
+      "qty": 2436.7451252258925,
+      "notional": 1372.1311800147002,
+      "fee": 0.5488524720058802,
+      "openedAt": "2026-12-05T06:59:28.246Z",
+      "aiConfidence": 56,
+      "aiReasoning": "4h only: Price 0.5631 is below both SMA20 (0.6325) and SMA50 (0.6524), trend is bearish, MACD is negative (-0",
+      "atrPct": 6.707765684856783
     }
   ],
   "closedTrades": [
@@ -742,10 +768,21 @@
       "reason": "timeout 77h (maxHoldHours)",
       "openedAt": "2026-12-01T15:18:40.116Z",
       "closedAt": "2026-12-04T20:34:27.573Z"
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "side": "SHORT",
+      "interval": "1h",
+      "entry": 0.05569,
+      "exit": 0.04615,
+      "pnl": 249.18386997015162,
+      "reason": "Take profit 13.8% (ATR*3=4.6%)",
+      "openedAt": "2026-12-03T17:58:46.516Z",
+      "closedAt": "2026-12-05T06:59:29.805Z"
     }
   ],
-  "totalPnl": 220.22487873998705,
-  "wins": 29,
+  "totalPnl": 469.40874871013864,
+  "wins": 30,
   "losses": 37,
   "marketDataSource": "okx-swap"
 }
