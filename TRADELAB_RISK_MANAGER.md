@@ -1,6 +1,6 @@
 # TradeLab Risk Manager Report
 
-Generated: 2026-12-05T06:59:09.561Z
+Generated: 2026-12-05T16:56:16.315Z
 Status: **NORMAL**
 
 ---
@@ -11,20 +11,20 @@ Status: **NORMAL**
 - **Next Action:** Normal operation. All risk limits within bounds.
 - **Entry Gate:** ✅ OPEN (all risk limits OK)
 - **Portfolio Stop-Loss:** ✅ OK
-- **Total PnL:** 249.73 USDT
+- **Total PnL:** 518.73 USDT
 
 ## Loss Windows (realized)
 
 | Window | PnL | Limit | Status |
 | --- | --- | --- | --- |
-| Daily (UTC) | 12.36 | -500 | ✅ |
-| Weekly (7d) | -594.06 | -2500 | ✅ |
-| Monthly | -325.93 | -5000 | ✅ |
-| Total (all time) | 249.73 | -5000 | ✅ |
+| Daily (UTC) | 281.35 | -500 | ✅ |
+| Weekly (7d) | -325.06 | -2500 | ✅ |
+| Monthly | -56.93 | -5000 | ✅ |
+| Total (all time) | 518.73 | -5000 | ✅ |
 
 ## Hard Exposure
 
-- **Open Notional:** 2665.31 USDT (max 30000)
+- **Open Notional:** 1543.85 USDT (max 30000)
 - **Status:** OK
 
 ## Active Locks
@@ -61,20 +61,20 @@ Status: **NORMAL**
 
 ## Portfolio Heat
 
-- **Heat:** 0.29% / 5% max
+- **Heat:** 0.32% / 5% max
 - **Status:** NORMAL
 - **Recommendation:** Portfolio heat within normal range.
 
 ## Correlation Guard
 
 - **OK:** ❌
-- **Active Positions:** 10
-- **Sector Distribution:** {"alt_mid":4,"blue_chip":2,"alt_large":4}
+- **Active Positions:** 11
+- **Sector Distribution:** {"alt_mid":5,"blue_chip":2,"alt_large":4}
 - **Warnings:**
-  - ⚠️ alt_mid: 4 positions (max 3)
+  - ⚠️ alt_mid: 5 positions (max 3)
   - ⚠️ alt_large: 4 positions (max 3)
 - **Blocks:**
-  - 🚫 max_concurrent_positions: 10/3
+  - 🚫 max_concurrent_positions: 11/3
 
 ## Trailing Stops
 
@@ -82,9 +82,9 @@ Status: **NORMAL**
 
 ## Margin Monitor
 
-- **Margin Level:** 384.56%
-- **Total PnL:** 249.73 USDT
-- **Total Exposure:** 2665.31 USDT
+- **Margin Level:** 681.33%
+- **Total PnL:** 518.73 USDT
+- **Total Exposure:** 1543.85 USDT
 
 ## Statistics
 

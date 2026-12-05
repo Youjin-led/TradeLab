@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T06:59:09.639Z",
+  "generatedAt": "2026-12-05T16:56:16.395Z",
   "summary": {
     "totalCandidates": 18,
-    "live": 10,
+    "live": 11,
     "quarantined": 5,
-    "rejected": 2,
+    "rejected": 1,
     "readyForReview": 1
   },
   "byStrategy": {
@@ -30,9 +30,9 @@
       "avgPnlPerTrade": 13.39
     },
     "breakout": {
-      "totalPnl": 102.46292754575208,
-      "trades": 68,
-      "wins": 36,
+      "totalPnl": 371.45734477935315,
+      "trades": 70,
+      "wins": 38,
       "losses": 32,
       "maxDd": 3.76,
       "symbols": [
@@ -45,12 +45,12 @@
         "DOTUSDT",
         "AVAXUSDT"
       ],
-      "forwardPnl": 102.45999999999995,
-      "forwardTrades": 68,
+      "forwardPnl": 371.46000000000004,
+      "forwardTrades": 70,
       "avgHoldBars": 0,
       "totalHoldBars": 0,
-      "winRate": 52.9,
-      "avgPnlPerTrade": 1.51
+      "winRate": 54.3,
+      "avgPnlPerTrade": 5.31
     }
   },
   "byTimeOfDay": {
@@ -115,9 +115,9 @@
       "avgPnl": 93.9
     },
     "12": {
-      "pnl": 82.57,
-      "trades": 11,
-      "avgPnl": 7.51
+      "pnl": 203.41,
+      "trades": 12,
+      "avgPnl": 16.95
     },
     "13": {
       "pnl": -15.44,
@@ -135,9 +135,9 @@
       "avgPnl": 0.2
     },
     "16": {
-      "pnl": 81.54,
-      "trades": 6,
-      "avgPnl": 13.59
+      "pnl": 229.69,
+      "trades": 7,
+      "avgPnl": 32.81
     },
     "17": {
       "pnl": 0,
@@ -197,14 +197,14 @@
       "avgPnl": -16.5
     },
     "Thursday": {
-      "pnl": 355.86,
-      "trades": 11,
-      "avgPnl": 32.35
+      "pnl": 504.01,
+      "trades": 12,
+      "avgPnl": 42
     },
     "Friday": {
-      "pnl": 145.55,
-      "trades": 19,
-      "avgPnl": 7.66
+      "pnl": 266.39,
+      "trades": 20,
+      "avgPnl": 13.32
     },
     "Saturday": {
       "pnl": 414.31,
@@ -770,26 +770,40 @@
       "pnl": 12.36,
       "symbol": "DOTUSDT",
       "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-05 04:00",
+      "equity": 10397.88,
+      "pnl": 148.15,
+      "symbol": "BTCUSDT",
+      "strategy": "breakout"
+    },
+    {
+      "time": "2026-12-05 04:00",
+      "equity": 10518.72,
+      "pnl": 120.84,
+      "symbol": "AVAXUSDT",
+      "strategy": "breakout"
     }
   ],
   "riskAdjusted": {
-    "sharpeRatio": 1.107,
-    "sortinoRatio": 1.116,
-    "calmarRatio": 5.775,
+    "sharpeRatio": 1.912,
+    "sortinoRatio": 2.032,
+    "calmarRatio": 10.363,
     "maxDrawdown": 13.74,
-    "avgDailyReturn": 0.315,
-    "dailyVolatility": 4.3745,
-    "annualizedReturn": 79.37,
-    "totalTrades": 79
+    "avgDailyReturn": 0.5652,
+    "dailyVolatility": 4.6102,
+    "annualizedReturn": 142.43,
+    "totalTrades": 81
   },
   "distribution": {
-    "totalTrades": 79,
+    "totalTrades": 81,
     "pnls": {
       "min": -154.93,
       "max": 313.87,
-      "median": 6.33,
-      "avg": 3.16,
-      "stdDev": 82.72
+      "median": 7.4,
+      "avg": 6.4,
+      "stdDev": 84.22
     },
     "holdTime": {
       "avgBars": 0,
